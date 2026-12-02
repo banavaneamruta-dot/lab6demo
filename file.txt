@@ -1,0 +1,9 @@
+student management system
+registration system
+student login system
+student usn update
+module2 techer registration
+module3 techer login
+module 4 teacher management system
+updating attendence
+added teacher login page
